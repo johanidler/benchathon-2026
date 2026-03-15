@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.venv/
+
+# Case data (copyrighted exam texts + generated outputs)
+cases/
+
+# OS
+.DS_Store
